@@ -1,0 +1,205 @@
+{
+ "F": [
+  {
+   "sev": "HIGH",
+   "area": "server",
+   "msg": "server process exited (code 1)"
+  },
+  {
+   "sev": "HIGH",
+   "area": "desktop:Bulwark(ffa)",
+   "msg": "Bulwark maxSp 15, expected 30"
+  },
+  {
+   "sev": "HIGH",
+   "area": "desktop:Bulwark(ffa)",
+   "msg": "Bulwark maxHp 50, expected 400"
+  },
+  {
+   "sev": "HIGH",
+   "area": "desktop:Bulwark(ffa)",
+   "msg": "picked Bulwark but the game spawned Specter"
+  },
+  {
+   "sev": "HIGH",
+   "area": "desktop:Aegis(team)",
+   "msg": "Aegis maxHp 50, expected 100"
+  },
+  {
+   "sev": "HIGH",
+   "area": "desktop:Aegis(team)",
+   "msg": "picked Aegis but the game spawned Specter"
+  },
+  {
+   "sev": "HIGH",
+   "area": "desktop:Eclipse(team)",
+   "msg": "Eclipse maxSp 15, expected 20"
+  },
+  {
+   "sev": "HIGH",
+   "area": "desktop:Eclipse(team)",
+   "msg": "Eclipse maxHp 50, expected 100"
+  },
+  {
+   "sev": "HIGH",
+   "area": "desktop:Eclipse(team)",
+   "msg": "picked Eclipse but the game spawned Specter"
+  },
+  {
+   "sev": "HIGH",
+   "area": "mobile:Specter(ffa)",
+   "msg": "dragging the left joystick does not move the ship (check pointer events, overlays, CFG.touch positions)"
+  },
+  {
+   "sev": "HIGH",
+   "area": "mobile:Specter(ffa)",
+   "msg": "double-tap on the move stick did not dash"
+  },
+  {
+   "sev": "HIGH",
+   "area": "net",
+   "msg": "remaining clients stopped receiving after others disconnected abruptly"
+  },
+  {
+   "sev": "HIGH",
+   "area": "net",
+   "msg": "server crashed on malformed messages"
+  },
+  {
+   "sev": "HIGH",
+   "area": "server",
+   "msg": "server is not running at the end of the test"
+  },
+  {
+   "sev": "MED",
+   "area": "desktop:home",
+   "msg": "<select> dropdowns still present"
+  },
+  {
+   "sev": "MED",
+   "area": "desktop:rules",
+   "msg": "<select> dropdowns still present"
+  },
+  {
+   "sev": "MED",
+   "area": "desktop:settings",
+   "msg": "<select> dropdowns still present"
+  },
+  {
+   "sev": "MED",
+   "area": "desktop:training",
+   "msg": "<select> dropdowns still present"
+  },
+  {
+   "sev": "MED",
+   "area": "desktop",
+   "msg": "team-size buttons (2v2/3v3/4v4) are visible in Free For All"
+  },
+  {
+   "sev": "MED",
+   "area": "desktop:mode-select",
+   "msg": "<select> dropdowns still present"
+  },
+  {
+   "sev": "MED",
+   "area": "desktop:mode-select",
+   "msg": "8 buttons partly off-screen"
+  },
+  {
+   "sev": "MED",
+   "area": "desktop:Specter(ffa):class-select",
+   "msg": "<select> dropdowns still present"
+  },
+  {
+   "sev": "MED",
+   "area": "desktop:Bulwark(ffa):class-select",
+   "msg": "<select> dropdowns still present"
+  },
+  {
+   "sev": "MED",
+   "area": "desktop:Bulwark(ffa)",
+   "msg": "Bulwark starting SP 8.3 is above 20% of max"
+  },
+  {
+   "sev": "MED",
+   "area": "desktop:Aegis(team):class-select",
+   "msg": "<select> dropdowns still present"
+  },
+  {
+   "sev": "MED",
+   "area": "desktop:Eclipse(team):class-select",
+   "msg": "<select> dropdowns still present"
+  },
+  {
+   "sev": "MED",
+   "area": "mobile:home-landscape",
+   "msg": "<select> dropdowns still present"
+  },
+  {
+   "sev": "MED",
+   "area": "mobile:home-portrait",
+   "msg": "<select> dropdowns still present"
+  },
+  {
+   "sev": "MED",
+   "area": "mobile:rules",
+   "msg": "<select> dropdowns still present"
+  },
+  {
+   "sev": "MED",
+   "area": "mobile:rules",
+   "msg": "4 buttons smaller than 44px"
+  },
+  {
+   "sev": "MED",
+   "area": "mobile:settings",
+   "msg": "<select> dropdowns still present"
+  },
+  {
+   "sev": "MED",
+   "area": "mobile:settings",
+   "msg": "2 buttons smaller than 44px"
+  },
+  {
+   "sev": "MED",
+   "area": "mobile:training",
+   "msg": "<select> dropdowns still present"
+  },
+  {
+   "sev": "MED",
+   "area": "mobile:training",
+   "msg": "7 buttons smaller than 44px"
+  },
+  {
+   "sev": "MED",
+   "area": "mobile:Specter(ffa):class-select",
+   "msg": "<select> dropdowns still present"
+  },
+  {
+   "sev": "MED",
+   "area": "mobile:Specter(ffa):class-select",
+   "msg": "18 buttons smaller than 44px"
+  }
+ ],
+ "M": {
+  "heapMB_Specter": 5,
+  "heapMB_Bulwark": 5,
+  "heapMB_Aegis": 5,
+  "heapMB_Eclipse": 5,
+  "rafPerSec": [
+   60,
+   60,
+   60,
+   61
+  ],
+  "elementAtMoveStick": "CANVAS.#game",
+  "net": {
+   "msgsPerSec": 0.3,
+   "avgBytes": 249,
+   "kbPerSecPerClient": 0.1,
+   "gapP50ms": 0,
+   "gapP95ms": 0,
+   "gapMaxMs": 0
+  }
+ }
+}
